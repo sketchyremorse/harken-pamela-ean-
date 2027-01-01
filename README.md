@@ -19,6 +19,9 @@ $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽�
 <img alt="Untitled153_20270101175959" src="https://github.com/user-attachments/assets/072b4e8f-2abe-4f44-897d-d06b69a15bd1" />
 <br>
 <br>
+<img width="250" alt="Untitled154_20270101205023" src="https://github.com/user-attachments/assets/ddafde55-2b01-4b79-aef9-5337a2545604" />
+<br>
+<br>
 <table>
 <tr>
 <td>
@@ -48,6 +51,8 @@ $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽�
 <br>
 <p align="center">
 $\color{#A64B95}{\texttt{ ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ }}$
+<br>
+<img width="450" alt="Untitled154_20270101205421" src="https://github.com/user-attachments/assets/f897da19-fe51-433a-b1d0-4a4fe9b44081" />
 </p>
 <br>
 <table>
