@@ -44,8 +44,14 @@
 <br>
 <table>
 <tr>
-<td>
-mmmmznznzn wip
+<td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
+<a href="">
+</td>
+<td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
+<a href="">
+</td>
+<td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
+<a href="">
 </td>
 </tr>
 </table>
