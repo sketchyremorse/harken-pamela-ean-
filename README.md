@@ -32,17 +32,26 @@ $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽�
 <img width="400" alt="Untitled153_20270101175805" src="https://github.com/user-attachments/assets/cb95c73f-521e-4529-a709-340c6f5be9b7" />
 </td>
 <td>
+<br>
+$\color{#A64B95}{\texttt{ 𝘼𝘽𝙊𝙐𝙏 𝙈𝙀 }}$
+<br>
+$\color{#441885}{\texttt{═══════════════════════}}$
+<br>
 $\color{#441885}{\texttt{ ****message**** }}$
 <br>
 <details align="left">
 <summary>$\color{#A64B95}{\texttt{˙ . ꒷ ⋮ ⌗ ┆ 𝘽𝙔𝙄 . 𖦹˙}}$ </summary>
 *****
 </details>
+$\color{#441885}{\texttt{═════════════}}$
+<br>
 <br>
 <details align="left">
 <summary>$\color{#A64B95}{\texttt{𓍢ִ໋⋆ ⋮ ⌗ ┆  𝘿𝙉𝙄 ⋆}}$ </summary>
 *****
 </details>
+$\color{#441885}{\texttt{═════════════}}$
+<br>
 <br>
 <details align="left">
 <summary>$\color{#A64B95}{\texttt{𖦹 ׂ 𓈒 ⋮ ⌗ ┆ 𝙄𝙉𝙏𝙀𝙍𝘼𝘾𝙏 ／ ⋆ ۪}}$ </summary>
