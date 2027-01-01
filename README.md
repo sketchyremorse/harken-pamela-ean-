@@ -3,6 +3,10 @@
 <br>
 <br>
 <br>
+<img src="https://hits.sh/github.com/startledspindles.svg?label=Bats&extraCount=970&labelColor=A64B95&color=FBE5B3" alt="Visitor count">
+<img src="https://img.shields.io/github/followers/startledspindles?style=flat&label=Plants&labelColor=A64B95&color=FBE5B3" alt="Profile followers">
+<br>
+<br>
 <table>
 <tr>
 <td>
@@ -28,7 +32,7 @@ $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽�
 <img width="400" alt="Untitled153_20270101175805" src="https://github.com/user-attachments/assets/cb95c73f-521e-4529-a709-340c6f5be9b7" />
 </td>
 <td>
-****message****
+$\color{#441885}{\texttt{ ****message**** }}$
 <br>
 <details align="left">
 <summary>$\color{#A64B95}{\texttt{˙ . ꒷ ⋮ ⌗ ┆ 𝘽𝙔𝙄 . 𖦹˙}}$ </summary>
@@ -50,7 +54,7 @@ $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽�
 </table>
 <br>
 <p align="center">
-$\color{#A64B95}{\texttt{ ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ }}$
+$\color{#441885}{\texttt{ ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ }}$
 <br>
 <img width="450" alt="Untitled154_20270101205421" src="https://github.com/user-attachments/assets/f897da19-fe51-433a-b1d0-4a4fe9b44081" />
 </p>
