@@ -22,25 +22,26 @@ $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽�
 <table>
 <tr>
 <td>
-***photo***
+<img width="400" alt="Untitled153_20270101175805" src="https://github.com/user-attachments/assets/cb95c73f-521e-4529-a709-340c6f5be9b7" />
 </td>
 <td>
 ****message****
 <br>
-<details align="center">
-<summary>*****byi*****</summary>
+<details align="left">
+<summary>$\color{#A64B95}{\texttt{˙ . ꒷ ⋮ ⌗ ┆ 𝘽𝙔𝙄 . 𖦹˙}}$ </summary>
 *****
 </details>
 <br>
-<details align="center">>
-<summary>*****dni*****</summary>
+<details align="left">
+<summary>$\color{#A64B95}{\texttt{𓍢ִ໋⋆ ⋮ ⌗ ┆  𝘿𝙉𝙄 ⋆}}$ </summary>
 *****
 </details>
 <br>
-<details align="center">>
-<summary>*****int*****</summary>
+<details align="left">
+<summary>$\color{#A64B95}{\texttt{𖦹 ׂ 𓈒 ⋮ ⌗ ┆ 𝙄𝙉𝙏𝙀𝙍𝘼𝘾𝙏 ／ ⋆ ۪}}$ </summary>
 *****
 </details>
+</p>
 </td>
 </tr>
 </table>
