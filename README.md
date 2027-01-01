@@ -6,13 +6,15 @@
 <table>
 <tr>
 <td>
-****message board****
+<img width="400" alt="Untitled153_20270101174016" src="https://github.com/user-attachments/assets/f2c50161-0e0a-4915-9edf-e2505634b379" />
+<br>
+$\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽𝙔𝙄 𝘽𝙀𝙇𝙊𝙒 ⋆╰⊹ ࣪ }}$
 </td>
 </tr>
 </table>
 <br>
 <br>
-***divider***
+<img alt="Untitled153_20270101175959" src="https://github.com/user-attachments/assets/072b4e8f-2abe-4f44-897d-d06b69a15bd1" />
 <br>
 <br>
 <table>
