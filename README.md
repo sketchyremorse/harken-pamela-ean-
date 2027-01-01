@@ -46,17 +46,20 @@ $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽�
 </tr>
 </table>
 <br>
+<p align="center">
+$\color{#A64B95}{\texttt{ ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹ }}$
+</p>
 <br>
 <table>
 <tr>
 <td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
-<a href=""><img width="200" alt="Untitled154_20270101202710" src="https://github.com/user-attachments/assets/e37728d8-ccff-4519-8f94-a4176949623a" /></a>
+<a href="https://startledspindles.atabook.org/"><img width="200" alt="Untitled154_20270101202710" src="https://github.com/user-attachments/assets/e37728d8-ccff-4519-8f94-a4176949623a" /></a>
 </td>
 <td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
-<a href=""><img width="200" alt="Untitled154_20270101202759" src="https://github.com/user-attachments/assets/2137688b-57a6-4e1b-9119-ed74125a6c8e" /></a>
+<a href="https://colormytree.me/2026/01M99NASYA8SJMMGKCSY1VZ028?page=1"><img width="200" alt="Untitled154_20270101202759" src="https://github.com/user-attachments/assets/2137688b-57a6-4e1b-9119-ed74125a6c8e" /></a>
 </td>
 <td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
-<a href=""><img width="200" alt="Untitled154_20270101202834" src="https://github.com/user-attachments/assets/acbd7b80-d595-4641-a626-247e7571e736" /></a>
+<a href="https://swimminwiththefish.straw.page/"><img width="200" alt="Untitled154_20270101202834" src="https://github.com/user-attachments/assets/acbd7b80-d595-4641-a626-247e7571e736" /></a>
 </td>
 </tr>
 </table>
