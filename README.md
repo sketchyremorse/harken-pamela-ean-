@@ -6,9 +6,11 @@
 <table>
 <tr>
 <td>
+<p align="center">
 <img width="400" alt="Untitled153_20270101174016" src="https://github.com/user-attachments/assets/f2c50161-0e0a-4915-9edf-e2505634b379" />
 <br>
 $\color{#A64B95}{\texttt{ .𖥔 ݁ ˖╭ ┆ ⋆ ⩩ 𝙍𝙀𝘼𝘿 — 𝘽𝙔𝙄 𝘽𝙀𝙇𝙊𝙒 ⋆╰⊹ ࣪ }}$
+</p>
 </td>
 </tr>
 </table>
